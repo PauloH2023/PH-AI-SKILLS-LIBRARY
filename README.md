@@ -5,6 +5,8 @@ Biblioteca de competências, ferramentas, instruções e recursos de IA do ecoss
 ## Conteúdo
 
 - `referencias/100-repositorios-github.md` — 100 repositórios selecionados (web, apps, vídeo, animação, design, hospedagem, conteúdo).
+- `referencias/100-plugins-e-skills.md` — 100 plugins e skills para agentes de IA.
+- `referencias/mcps-recomendados.md` — 64 servidores MCP úteis.
 
 ## Como usar nos outros projetos
 
