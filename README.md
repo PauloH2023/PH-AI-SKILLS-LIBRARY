@@ -7,6 +7,27 @@ Biblioteca de competências, ferramentas, instruções e recursos de IA do ecoss
 - `referencias/100-repositorios-github.md` — 100 repositórios selecionados (web, apps, vídeo, animação, design, hospedagem, conteúdo).
 - `referencias/100-plugins-e-skills.md` — 100 plugins e skills para agentes de IA.
 - `referencias/mcps-recomendados.md` — 64 servidores MCP úteis.
+- `referencias/capturas-2026-12-01.md` — dicas tiradas de prints de redes sociais (ainda não verificadas).
+
+## Skills guardadas (cópias revisadas)
+
+| Skill | Origem | Licença | Para que serve |
+|---|---|---|---|
+| [`skills/untangle-codebase`](skills/untangle-codebase/LEIA-ME.md) | caldoai/skills | MIT | Refatora um projeto inteiro: acha lógica duplicada, wrappers desnecessários, código morto e contornos temporários |
+
+Cada pasta em `skills/` tem o `SKILL.md` original sem alterações, a licença do autor e um `LEIA-ME.md` em português com a origem, o uso e os cuidados.
+
+## Mapa dos projetos PH
+
+| Área | Projeto | Repositório |
+|---|---|---|
+| Tecnologia | JARVIS (assistente com acesso ao PC, sempre pede permissão) | `PauloH2023/jarvis-assistente-pessoal` |
+| Tecnologia | LYRA Finance (app de finanças PWA) | `PauloH2023/lyra-finance-compass` (Lovable); `LYRA-FINANCE` deve ser unido a ele e depois apagado |
+| Estudos | Concursos (PPRN, Guarda Municipal de Nísia Floresta) | `PauloH2023/estudos-concursos` (a criar) |
+| Conteúdo | Bíblia em Minutos | `PauloH2023/biblia-em-minutos` (a criar) |
+| Conteúdo | Atlas Lyra | `PauloH2023/atlas-lyra` (a criar) |
+| Conteúdo | Dark Echo | `PauloH2023/dark-echo` (a criar) |
+| Biblioteca | Skills, plugins, MCPs e referências | este repositório |
 
 ## Como usar nos outros projetos
 
