@@ -2,6 +2,16 @@
 
 Biblioteca de competências, ferramentas, instruções e recursos de IA do ecossistema PH, para uso com ChatGPT, Claude e Codex.
 
+## Mapa de pastas
+
+```
+referencias/   Listas de repositórios, plugins/skills, MCPs e dicas de prints
+skills/        Cópias revisadas de skills de terceiros (uma pasta por skill)
+README.md      Este índice
+```
+
+Onde mexer: nova referência → arquivo em `referencias/`; nova skill → pasta nova em `skills/<nome>/` com `SKILL.md`, `LICENSE` e `LEIA-ME.md`, e uma linha na tabela "Skills guardadas" abaixo.
+
 ## Conteúdo
 
 - `referencias/100-repositorios-github.md` — 100 repositórios selecionados (web, apps, vídeo, animação, design, hospedagem, conteúdo).
@@ -21,8 +31,8 @@ Cada pasta em `skills/` tem o `SKILL.md` original sem alterações, a licença d
 
 | Área | Projeto | Repositório |
 |---|---|---|
-| Tecnologia | JARVIS (assistente com acesso ao PC, sempre pede permissão) | `PauloH2023/jarvis-assistente-pessoal` |
-| Tecnologia | LYRA Finance (app de finanças PWA) | `PauloH2023/lyra-finance-compass` (Lovable); `LYRA-FINANCE` deve ser unido a ele e depois apagado |
+| Tecnologia | JARVIS (assistente com acesso ao PC, sempre pede permissão; skills pessoais em `agent/skills/`) | `PauloH2023/jarvis-assistente-pessoal` |
+| Tecnologia | LYRA ONE Finance (app de finanças PWA) | `PauloH2023/lyra-finance-compass` (Lovable). O antigo `LYRA-FINANCE` já foi copiado para `legado/` e apagado |
 | Estudos | Concursos (PPRN, Guarda Municipal de Nísia Floresta) | `PauloH2023/estudos-concursos` (a criar) |
 | Conteúdo | Bíblia em Minutos | `PauloH2023/biblia-em-minutos` (a criar) |
 | Conteúdo | Atlas Lyra | `PauloH2023/atlas-lyra` (a criar) |
