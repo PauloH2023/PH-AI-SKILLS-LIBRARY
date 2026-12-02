@@ -17,6 +17,18 @@ Biblioteca de competências, ferramentas, instruções e recursos de IA do ecoss
 
 Cada pasta em `skills/` tem o `SKILL.md` original sem alterações, a licença do autor e um `LEIA-ME.md` em português com a origem, o uso e os cuidados.
 
+## Mapa dos projetos PH
+
+| Área | Projeto | Repositório |
+|---|---|---|
+| Tecnologia | JARVIS (assistente com acesso ao PC, sempre pede permissão) | `PauloH2023/jarvis-assistente-pessoal` |
+| Tecnologia | LYRA Finance (app de finanças PWA) | `PauloH2023/lyra-finance-compass` (Lovable); `LYRA-FINANCE` deve ser unido a ele e depois apagado |
+| Estudos | Concursos (PPRN, Guarda Municipal de Nísia Floresta) | `PauloH2023/estudos-concursos` (a criar) |
+| Conteúdo | Bíblia em Minutos | `PauloH2023/biblia-em-minutos` (a criar) |
+| Conteúdo | Atlas Lyra | `PauloH2023/atlas-lyra` (a criar) |
+| Conteúdo | Dark Echo | `PauloH2023/dark-echo` (a criar) |
+| Biblioteca | Skills, plugins, MCPs e referências | este repositório |
+
 ## Como usar nos outros projetos
 
 Este repositório é uma biblioteca: nada aqui se aplica sozinho aos outros projetos. Cada projeto (JARVIS, LYRA, LYRA Finance) precisa referenciá-la, por exemplo apontando o arquivo no `AGENTS.md`/`CLAUDE.md` do projeto, ou subindo cada skill no Claude.
