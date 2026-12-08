@@ -4,7 +4,7 @@ Levantamento original de 01/12/2026 a partir de listas públicas (designrevision
 
 > **Segurança:** plugins e skills de terceiros executam instruções e, às vezes, código na sua máquina. Leia o conteúdo antes de instalar e prefira os oficiais da Anthropic. Entradas sem link estão dentro de outro repositório citado na mesma seção.
 
-> **Expansão concluída (08/12/2026):** lista ampliada de 100 para 1000 itens verificados, no mesmo padrão. Nada foi enviado ao GitHub — esta é uma cópia de trabalho local, aguardando aprovação do Paulo para publicar.
+> **Expansão concluída (08/12/2026):** lista ampliada de 100 para 1000 itens verificados, no mesmo padrão. Publicada no PR #3, aguardando aprovação do Paulo para merge.
 
 ## Catálogos e marketplaces
 
