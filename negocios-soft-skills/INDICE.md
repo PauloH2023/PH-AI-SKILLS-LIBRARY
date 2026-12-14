@@ -34,7 +34,7 @@ SKILL-02, 03 e 04 cobrem lacunas que nenhuma skill da casa cobria
 
 ## Skills
 
-1. `SKILL-01-vender-servicos.md` — precificação pelo custo antes do mercado, proposta que o cliente leigo entende, sinal de 30% e recorrência mensal; ponte com `funil_de_vendas_mei` e `gestao-de-clientes`.
+1. `SKILL-01-vender-servicos.md` — precificação pelo custo antes do mercado, proposta que o cliente leigo entende, sinal pela política dupla (30% padrão, 50% estratégico) e recorrência mensal; ponte com `funil_de_vendas_mei` e `gestao-de-clientes`.
 2. `SKILL-02-comunicacao-eficaz.md` — mensagem comercial clara no WhatsApp (contexto → pedido → prazo), escuta ativa, feedback específico e CNV para conversa difícil.
 3. `SKILL-03-delegacao.md` — delegar para agentes de IA e humanos: matriz de Eisenhower, briefing fechado, níveis de delegação e check-in sem microgerenciar; ponte com `passagem-de-tarefa`.
 4. `SKILL-04-global-workers.md` — caminho realista de trabalho remoto em dólar: pré-requisitos (inglês + portfólio), plataformas, recebimento e formalização no Brasil, sem promessa milagrosa.
@@ -43,7 +43,7 @@ SKILL-02, 03 e 04 cobrem lacunas que nenhuma skill da casa cobria
 
 - **REGRA DE DINHEIRO DO PH (obrigatória, reforçada em 14/12/2026):** NADA de pagar, assinar ou contratar sem **orçamento apresentado e aprovado pelo PH antes**. Nas skills deste pacote, qualquer item com custo (plataforma de freelance, ferramenta, plano pago, taxa, contador, abertura de empresa) aparece como **ORÇAMENTO PARA DECISÃO DO PH** — nunca como contratação feita nem recomendada como fechada. Preço/taxa pesquisado é **informação para orçamento, sempre com data e fonte**, não autorização de gasto.
 - **Regra de preço da casa vence qualquer atalho:** 20–30% abaixo do mercado pesquisado, **nunca abaixo do piso de custo + lucro**; se os dois critérios brigarem, o piso vence.
-- **Sinal de 30% para todos os clientes**, antes de começar, via Pix (CNPJ) na conta PJ do Banco do Brasil. (Atenção: a `funil_de_vendas_mei` ainda menciona sinal de 50% — está desatualizada nesse ponto; vale a regra de 30% até a correção ser aprovada pelo PH.)
+- **Sinal antes de começar, via Pix (CNPJ) na conta PJ do Banco do Brasil — política dupla (decisão do PH, 14/12/2026):** 30% é o padrão da casa; 50% é a opção estratégica para cliente novo sem histórico, projeto grande/de maior risco ou cliente que já resistiu a sinal. A `funil_de_vendas_mei` foi alinhada à mesma política na mesma data (a antiga divergência 50% × 30% está resolvida).
 - Nenhum documento de cliente sai sem o **pre-flight de completude** (fluxo do dinheiro, arquitetura de pagamentos, impostos, saída/cancelamento, dependências do cliente) — os 5 itens cobertos ou marcados como decisão pendente do PH.
 - Nada importante é enviado a cliente sem aprovação do PH; automação avisa e lembra, não conversa nem fecha negócio no lugar dele.
 - Dinheiro da empresa só na conta da empresa (PJ); nada de misturar PF×PJ.
